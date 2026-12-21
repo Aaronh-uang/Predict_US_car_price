@@ -1,33 +1,33 @@
 {
-  "asof": "2026-12-15",
+  "asof": "2026-12-21",
   "window": [
-    "2026-10-14",
-    "2026-12-13"
+    "2026-10-21",
+    "2026-12-20"
   ],
   "source": "Rebrowser AutoTrader sample (KBB fair-price range), github.com/rebrowser/autotrader-dataset",
   "how": "Nationwide price, options not set, today's market, compared with the middle of KBB's fair-price range.",
   "all": {
-    "n": 13354,
+    "n": 16115,
     "median_gap_pct": 11.4,
-    "median_signed_pct": -1.7,
+    "median_signed_pct": -1.8,
     "within_10pct": 45.2,
-    "kbb_inside_range_pct": 54.8
+    "kbb_inside_range_pct": 55.1
   },
-  "matched_of": 15007,
-  "today_range_scale": 1.99,
+  "matched_of": 17959,
+  "today_range_scale": 1.939,
   "model_years_2015_2021": {
-    "n": 5177,
-    "median_gap_pct": 11.5,
-    "median_signed_pct": -4.9,
-    "within_10pct": 44.3,
-    "kbb_inside_range_pct": 58.3
+    "n": 6357,
+    "median_gap_pct": 11.2,
+    "median_signed_pct": -4.4,
+    "within_10pct": 45.4,
+    "kbb_inside_range_pct": 59.7
   },
   "model_years_2022_plus": {
-    "n": 6776,
-    "median_gap_pct": 10.1,
-    "median_signed_pct": -0.3,
-    "within_10pct": 49.4,
-    "kbb_inside_range_pct": 51.7
+    "n": 8023,
+    "median_gap_pct": 10.4,
+    "median_signed_pct": -0.5,
+    "within_10pct": 48.6,
+    "kbb_inside_range_pct": 51.4
   },
   "history": [
     {
@@ -53,6 +53,11 @@
     {
       "date": "2026-12-15",
       "n": 13354,
+      "median_gap_pct": 11.4
+    },
+    {
+      "date": "2026-12-21",
+      "n": 16115,
       "median_gap_pct": 11.4
     }
   ]
